@@ -3,6 +3,7 @@ stages:
 
 compiling:
   stage: build
-  tags: java
+  tags: 
+    - java
   script:
     - ./mvnw --batch-mode --errors --fail-at-end --show-version clean install
